@@ -1,91 +1,34 @@
-# Brand Studio decisions
+# BRAND-001: White / Tee Lab
 
-This is the durable agreement between the learner and agent. Keep it concise and update it only with agreed choices or actual evidence. `Not chosen yet` is a valid status. Persona cards are hypotheses unless supported by real research.
+The first brand feature turns the neutral product page into a storefront for one ordinary white T-shirt. It changes presentation, not product facts. The fictional price remains $28. No orders, payment details, or personal information are collected.
 
-[LEARNING.md](LEARNING.md) holds the short, reviewable record of learner explanations and help received. Keep the brand decisions and implementation evidence here; link rather than duplicate them.
+## Audience and promise
 
-## Current stage
+The primary audience is a busy student or young worker who wants one everyday shirt and needs to find sizing and price quickly. A second possible audience is a gift shopper who may want more styling guidance. These are design hypotheses, not interview findings.
 
-- Stage: Baseline ready to try; brand decisions pending.
-- Current feature: `BRAND-001` — first branded storefront and live style guide.
-- Status: Pending learner scope agreement.
-- Next small decision: Confirm the first slice after trying the neutral storefront.
+The brand is practical, calm, and friendly (Everyperson archetype). Its promise is to help people check the fit and see the fictional price before adding anything to the demo bag.
 
-## Product boundary
+## Visual choices and comparison
 
-The product is the same white T-shirt throughout the comparison. The baseline offers a size selector and temporary demo bag. No real orders, payment, accounts, or persistence. Keep product facts stable between directions; do not add unsupported claims about materials, manufacturing, sustainability, fit, delivery, scarcity, reviews, or sales.
+[Compare the two heroes](public/hero-comparison.html). Both use the same product illustration, headline, support line, and size-selection action. The proposed storefront uses the modernist direction: aligned type, a clear product grid, and information near its control. The other direction layers brighter shapes and offsets the image for a more expressive look.
 
-## Audience hypotheses
+The two references are the Swiss posters in [MoMA’s Word and Image catalogue](https://assets.moma.org/documents/moma_catalogue_2753_300299007.pdf#page=103) and Cooper Hewitt’s [record of April Greiman’s Your Turn, My Turn](https://www.cooperhewitt.org/2017/08/30/26363/). These informed the layout choices, not product claims.
 
-The primary need guides the page. Give the secondary card one contrasting need to check that same page; keep both cards brief.
-
-| Tiny card                             | Primary audience          | Secondary audience        |
-| ------------------------------------- | ------------------------- | ------------------------- |
-| Person in a concrete situation        | Not chosen yet            | Not chosen yet            |
-| Goal or meaning they seek             | Not chosen yet            | Not chosen yet            |
-| Concern before choosing               | Not chosen yet            | Not chosen yet            |
-| What the page should help them decide | Not chosen yet            | Not chosen yet            |
-| Evidence or assumption                | Assumption; not validated | Assumption; not validated |
-
-## Early brand brief
-
-| Decision                                 | Agreement      |
-| ---------------------------------------- | -------------- |
-| Brand name                               | Not chosen yet |
-| One-sentence promise                     | Not chosen yet |
-| Primary archetype: the brand's character | Not chosen yet |
-| Three voice traits                       | Not chosen yet |
-| One example line in this voice           | Not chosen yet |
-| Learner's predicted audience effect      | Not chosen yet |
-
-## Visual decision
-
-Compare two small hero previews before building the whole page. Hold the product, headline, supporting copy, and action identical. Use specific real design references and annotate visual choices, intended effect, and risk.
-
-A simple original SVG wordmark is enough. Show small-size and one-color presentations; they may use the same asset when it works.
-
-| Item                                              | Agreement or evidence |
-| ------------------------------------------------- | --------------------- |
-| Shared headline / support / action                | Not chosen yet        |
-| Modernist preview, reference, and annotations     | Not chosen yet        |
-| Postmodernist preview, reference, and annotations | Not chosen yet        |
-| Chosen direction and reason                       | Not chosen yet        |
-| Original SVG logo                                 | Not chosen yet        |
-| Monochrome and small-size variants                | Not chosen yet        |
-| Logo review at actual use size                    | Not checked yet       |
-| Shared palette, typography, spacing, and assets   | Not chosen yet        |
+The one-color wordmark, warm neutral background, dark type, and mint accent are shared by the [storefront](public/index.html) and [live style guide](public/styleguide.html). The guide shows the wordmark at two sizes.
 
 ## Ethical persuasion
 
-Choose two applications that help the visitor make a voluntary, informed decision. Record their real implementation and mechanism rather than a principle name alone. Required size selection or validation alone does not establish consistency. Do not invent social proof, scarcity, authority, or product facts.
+- **Reciprocity:** The size selector gives a free measuring tip with no email signup.
+- **Liking:** The language is familiar and matter-of-fact, aimed at people choosing an everyday basic. No endorsements, scarcity, guarantees, or customer reviews are invented.
 
-| Principle      | Actual copy or interaction | Visitor benefit / factual support |
-| -------------- | -------------------------- | --------------------------------- |
-| Not chosen yet | Not chosen yet             | Not chosen yet                    |
-| Not chosen yet | Not chosen yet             | Not chosen yet                    |
+## Acceptance checks
 
-## BRAND-001 — first branded storefront and live style guide
+1. Both directions use the same shirt, wording, and action.
+2. The storefront and style guide use the same CSS and wordmark.
+3. Customers can choose a size and add a sample item to the temporary demo bag.
+4. The portfolio copy makes no claims about fabric, shipping, fit, or customer reviews.
+5. Learner review: try the bag using a phone-sized screen and keyboard only. Record what happened and one reason to keep or revise the feature. This is pending.
 
-**Scope:** turn the working neutral storefront into the chosen brand's first coherent page. Keep the existing size selector and demo bag usable. Do not add checkout or all future features.
+## Review link
 
-Keep when:
-
-- The learner has chosen the audience hypotheses, brief, visual direction, and logo; the page visibly expresses those choices.
-- Two annotated hero directions compare modernist/postmodernist thinking with the same content and real source links.
-- The selected SVG logo works at small size and in one color; the presentations may share one asset.
-- The storefront and live style guide share CSS variables, typography, components, and assets; they do not drift into separate identities.
-- Two ethical persuasion applications are visible and their claims are supportable.
-- Prepared checks pass, the agent has reviewed the slice and discussed one actual check, and the learner has reported a browser impression plus keyboard/mobile observations.
-- The issue, branch, commit, and PR explain this feature in the learner's repository; agreed decisions and actual evidence are saved here. The learner has approved keeping and merging the change, and the merge into `main` is verified. Publishing is a separate choice.
-
-## Evidence
-
-Write a short result and link only evidence that exists. A passing browser check is evidence for its assertions, not customer research or proof of full accessibility.
-
-| Spec ID   | Files           | Issue / PR      | Actual checks and observations            |
-| --------- | --------------- | --------------- | ----------------------------------------- |
-| BRAND-001 | Not changed yet | Not created yet | Not run yet; learner observations pending |
-
-## Later
-
-No follow-up is selected. After keeping `BRAND-001`, choose one next cycle: perhaps a brand story, a supported fit guide, or richer demo-bag behavior. Agree its scope and add one new spec ID at that time.
+[BRAND-001 pull request](https://github.com/aa3986-commits/is117-brand-studio/pull/2).

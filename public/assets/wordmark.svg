@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 52" role="img" aria-labelledby="title">
-  <title id="title">Neutral starter wordmark: Your Brand</title>
-  <text x="0" y="40" fill="#171a18" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" letter-spacing="-1.6">YOUR BRAND</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 175 26" width="175" height="26" role="img" aria-labelledby="title">
+  <title>White / Tee Lab</title>
+  <path fill="#172626" d="M2 6h22v3h-9v14h-4V9H2z"/>
+  <path fill="#172626" d="M31 23 39 3h3l-8 20z"/>
+  <text x="48" y="18" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#172626">WHITE / TEE LAB</text>
 </svg>

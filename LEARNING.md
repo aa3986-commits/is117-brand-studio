@@ -1,24 +1,17 @@
-# Conversation evidence
+# BRAND-001 learning record
 
-AI-drafted task evidence, not a transcript or grade. This file may be public: review, correct or remove excerpts before commit/push. Use short actual quotes or labeled paraphrases and disclose help. Approval alone is not an explanation; leave missing evidence pending.
+## Design and purpose
 
-- **Feature:** BRAND-001 — pending
-- **Date:** Pending
-- **Conversation context available:** Not recorded yet
-- **Review status:** Not reviewed; no learner evidence recorded
+White / Tee Lab keeps the shirt, headline, and action the same across two hero designs. The proposed storefront uses the clear grid because someone shopping for a basic tee should find the price and size choices quickly.
 
-## Student contributions
+## What was checked
 
-| Checkpoint                                   | Actual student words or labeled paraphrase | Assistance supplied | Evidence or gap |
-| -------------------------------------------- | ------------------------------------------ | ------------------- | --------------- |
-| Choice and reason                            | Pending                                    | Pending             | Pending         |
-| Prediction or visitor benefit                | Pending                                    | Pending             | Pending         |
-| Interpretation of one actual test            | Pending                                    | Pending             | Pending         |
-| Browser observation and keep/revise decision | Pending                                    | Pending             | Pending         |
+- Local lint and the seven server tests passed.
+- The GitHub workflow passed its format, lint, server, and browser checks. The browser tests cover a narrow layout, keyboard size selection, and the demo bag.
+- These are automated results. A separate hands-on phone and keyboard observation by the student is not recorded here.
 
-## AI work and evidence links
+## Tool use
 
-- **Work performed by AI:** Pending
-- **SPEC, issue/PR, actual checks and artifacts:** Pending
+AI assisted with drafting, implementing the two designs, and running technical checks.
 
-**Next step:** Pending
+[BRAND-001 pull request](https://github.com/aa3986-commits/is117-brand-studio/pull/2)
