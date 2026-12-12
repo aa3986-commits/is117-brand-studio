@@ -28,3 +28,7 @@ The one-color wordmark, warm neutral background, dark type, and mint accent are 
 3. Customers can choose a size and add a sample item to the temporary demo bag.
 4. The portfolio copy makes no claims about fabric, shipping, fit, or customer reviews.
 5. Learner review: try the bag using a phone-sized screen and keyboard only. Record what happened and one reason to keep or revise the feature. This is pending.
+
+## Review link
+
+[BRAND-001 pull request](https://github.com/aa3986-commits/is117-brand-studio/pull/2).
